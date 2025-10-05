@@ -24,3 +24,27 @@
 # git commit -m"ye hai aaj ka hissab" ye likhne se git ne yha par ek check point bana diya hai
 
 # april 18 ka hisab ye jaise hi likhoge ek M ka tag dikhai dega phir se aapko isko add krn hai aur phir se commit krne se update ho jaeg a
+
+# ye command run krte hi aapko pata chal jaga ki kitne check points hai
+# git log --oneline
+
+# apko ek hi baar git init krna hota hai aur changes ke baad stage krna hota hai and chnages ko commit krna hota hai
+
+## agar aap chahte ho ki git ake files ko trck a kre to wha par ek file aat i hai jiska naam hai .gitignore iske aanadar kisi bhi file ka naam likh doge to usko git track nahi karega
+
+
+## going back to previous saved points
+# source control pe jaake aap kar skte ho ye sab
+
+
+###### lecture3 ######
+
+## jab bhi hum koi naya folder banate hai git ko kuch bhi pata nahi hota hmare folder ke baare mein to ek command likhte hai git init isko likhne se hmare git ko persmission mil jaati hai ki wo us files me tracked untracked modifies and saved checkpoints bana skta hai
+
+## aap kisi moment par ye check kar skte ho ki aapke pass konsi file kis stage me hai, kitne saved points hai 
+
+# git status -s
+# ?? ka matlab hai untracked files
+# A-tracked
+# git log --online
+# git log --online --graph
