@@ -19,4 +19,8 @@
 # step3:
 # adding checkpoints to store versions of youyr code every time u chnge something and try to go to previous version u can go there
 
+# git add filnename -ye krne se git aapka project manage karne laga hai
 
+# git commit -m"ye hai aaj ka hissab" ye likhne se git ne yha par ek check point bana diya hai
+
+# april 18 ka hisab ye jaise hi likhoge ek M ka tag dikhai dega phir se aapko isko add krn hai aur phir se commit krne se update ho jaeg a
